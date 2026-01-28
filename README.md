@@ -30,6 +30,7 @@
 - **Render (渲染)**: 前端 Canvas 解析链上二进制像素数据进行渲染。
 - **Local Dev Tools**: 内置强大的本地开发工具，支持一键环境初始化、状态重置和自动空投。
 
+演示视频：https://www.bilibili.com/video/BV1GL67BqEzn/?vd_source=1a41aaf18179e52858f9cb0ffc7bc0cf
 ---
 
 ## 3. 快速开始 (Quick Start)
