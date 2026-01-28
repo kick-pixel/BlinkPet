@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+build
+target
+dist
+.anchor
+.DS_Store
+*.so
+*~
+test-ledger
+.env
+.env.local
+.trae
+

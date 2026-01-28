@@ -1,0 +1,64 @@
+/* Force Cache Invalidation: 2025-01-28 */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap");
+
+:root {
+  --primary: #4f46e5;
+  --secondary: #ec4899;
+  --bg-main: #f8fafc;
+  --text-main: #0f172a;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Button Base Styles */
+.btn-base {
+  @apply inline-flex items-center justify-center rounded-xl font-bold transition-all duration-200 active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed disabled:active:scale-100;
+}
+
+.btn-primary {
+  @apply btn-base bg-indigo-600 text-white hover:bg-indigo-700 shadow-lg shadow-indigo-500/30;
+}
+
+.btn-secondary {
+  @apply btn-base bg-white border border-gray-200 text-gray-700 hover:bg-gray-50 hover:border-gray-300;
+}
+
+.btn-muted {
+  @apply btn-base bg-gray-100 text-gray-600 hover:bg-gray-200;
+}
+
+.btn-warning {
+  @apply btn-base bg-amber-100 text-amber-700 hover:bg-amber-200;
+}
+
+/* Card Styles */
+.card-glass {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl;
+}
+
+/* Wallet Button Override */
+.wallet-adapter-button {
+  height: 40px !important;
+  border-radius: 12px !important;
+  background-color: #0f172a !important;
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  font-weight: 600 !important;
+  font-size: 14px !important;
+  padding: 0 20px !important;
+}
+
+.wallet-adapter-button-trigger {
+  background-color: #0f172a !important;
+}
